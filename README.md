@@ -100,6 +100,7 @@ cd tuplok-tuplok
 python -m pip install -r requirements.txt
 
 # 3. Run the app
+cd TUPLOK-TUPLOK
 python main.py
 ```
 
